@@ -1,0 +1,4 @@
+2026-05-16 16:10:09,186 | INFO | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-16 16:10:09,188 | INFO | Added job "daily_job" to job store "default"
+2026-05-16 16:10:09,188 | INFO | Scheduler started
+2026-05-16 16:10:19,310 | INFO | Scheduler has been shut down

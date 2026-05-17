@@ -1,0 +1,50 @@
+Type,Name,Symbol,Current Price,Previous Close,Change,Change %,Direction,Currency,Timestamp,Status,52W High,52W Low,Market Cap,PE Ratio,EPS,Volume,Avg Volume,Sector,Industry,Exchange
+Commodity,Gold,GC=F,4561.9,4685.3,-123.4,-2.63,▼,USD,2026-05-16 12:20:18,✅ Success,,,,,,,,,,
+Commodity,Silver,SI=F,77.547,85.328,-7.78,-9.12,▼,USD,2026-05-16 12:20:19,✅ Success,,,,,,,,,,
+Commodity,Copper,HG=F,6.295,6.6115,-0.32,-4.84,▼,USD,2026-05-16 12:20:20,✅ Success,,,,,,,,,,
+Commodity,Crude Oil,CL=F,101.02,96.92,4.1,4.23,▲,USD,2026-05-16 12:20:21,✅ Success,,,,,,,,,,
+Commodity,Natural Gas,NG=F,2.96,2.894,0.07,2.42,▲,USD,2026-05-16 12:20:22,✅ Success,,,,,,,,,,
+Index,Sensex,^BSESN,75237.99,75398.7,-160.71,-0.21,▼,INR,2026-05-16 12:20:23,✅ Success,,,,,,,,,,
+Index,Nifty 50,^NSEI,23643.5,23689.6,-46.1,-0.19,▼,INR,2026-05-16 12:20:24,✅ Success,,,,,,,,,,
+Index,Nifty Bank,^NSEBANK,53710.35,54128.95,-418.6,-0.77,▼,INR,2026-05-16 12:20:25,✅ Success,,,,,,,,,,
+Index,Nasdaq,^IXIC,26225.145,26635.223,-410.08,-1.54,▼,USD,2026-05-16 12:20:25,✅ Success,,,,,,,,,,
+Index,S&P 500,^GSPC,7408.5,7501.24,-92.74,-1.24,▼,USD,2026-05-16 12:20:26,✅ Success,,,,,,,,,,
+Index,Dow Jones,^DJI,49526.17,50063.46,-537.29,-1.07,▼,USD,2026-05-16 12:20:27,✅ Success,,,,,,,,,,
+Share,Suzlon Energy Limited,SUZLON.NS,53.84,53.47,0.37,0.69,▲,INR,2026-05-16 12:20:47,✅ Success,74.3,38.19,738452242432.0,22.81356,2.36,82878733.0,91992323.0,Industrials,Specialty Industrial Machinery,NSI
+Commodity,Gold,GC=F,437737.11,449577.96,-11840.85,-2.63,▼,INR,2026-05-16 12:34:25,✅ Success,,,,,,,,,,
+Commodity,Silver,SI=F,7441.02,8187.65,-746.53,-9.12,▼,INR,2026-05-16 12:34:26,✅ Success,,,,,,,,,,
+Commodity,Copper,HG=F,604.04,634.41,-30.71,-4.84,▼,INR,2026-05-16 12:34:27,✅ Success,,,,,,,,,,
+Commodity,Crude Oil,CL=F,9693.37,9299.96,393.42,4.23,▲,INR,2026-05-16 12:34:28,✅ Success,,,,,,,,,,
+Commodity,Natural Gas,NG=F,284.03,277.69,6.72,2.42,▲,INR,2026-05-16 12:34:28,✅ Success,,,,,,,,,,
+Index,Sensex,^BSESN,75237.99,75398.7,-160.71,-0.21,▼,INR,2026-05-16 12:34:29,✅ Success,,,,,,,,,,
+Index,Nifty 50,^NSEI,23643.5,23689.6,-46.1,-0.19,▼,INR,2026-05-16 12:34:30,✅ Success,,,,,,,,,,
+Index,Nifty Bank,^NSEBANK,53710.35,54128.95,-418.6,-0.77,▼,INR,2026-05-16 12:34:31,✅ Success,,,,,,,,,,
+Index,Nasdaq,^IXIC,26225.145,26635.223,-410.08,-1.54,▼,USD,2026-05-16 12:34:32,✅ Success,,,,,,,,,,
+Index,S&P 500,^GSPC,7408.5,7501.24,-92.74,-1.24,▼,USD,2026-05-16 12:34:33,✅ Success,,,,,,,,,,
+Index,Dow Jones,^DJI,49526.17,50063.46,-537.29,-1.07,▼,USD,2026-05-16 12:34:33,✅ Success,,,,,,,,,,
+Share,Aether Industries Limited,AETHER.NS,1111.5,1106.3,5.2,0.47,▲,INR,2026-05-16 12:35:01,✅ Success,1275.1,725.0,147473629184.0,68.48429,16.23,325672.0,346606.0,Basic Materials,Specialty Chemicals,NSI
+Share,Ather Energy Limited,ATHERENERG.NS,937.4,940.3,-2.9,-0.31,▼,INR,2026-05-16 12:35:28,✅ Success,989.4,301.0,359007846400.0,,-8.91,4124146.0,4106170.0,Consumer Cyclical,Auto Manufacturers,NSI
+Commodity,Gold (per 10g),GC=F,140735.64,144542.56,-3806.92,-2.63,▼,INR,2026-05-16 13:15:15,✅ Success,,,,,,,,,,
+Commodity,Silver,SI=F,7441.02,8187.65,-746.53,-9.12,▼,INR,2026-05-16 13:15:15,✅ Success,,,,,,,,,,
+Commodity,Copper,HG=F,604.04,634.41,-30.71,-4.84,▼,INR,2026-05-16 13:15:16,✅ Success,,,,,,,,,,
+Commodity,Crude Oil,CL=F,9693.37,9299.96,393.42,4.23,▲,INR,2026-05-16 13:15:17,✅ Success,,,,,,,,,,
+Commodity,Natural Gas,NG=F,284.03,277.69,6.72,2.42,▲,INR,2026-05-16 13:15:18,✅ Success,,,,,,,,,,
+Index,Sensex,^BSESN,75237.99,75398.7,-160.71,-0.21,▼,INR,2026-05-16 13:15:19,✅ Success,,,,,,,,,,
+Index,Nifty 50,^NSEI,23643.5,23689.6,-46.1,-0.19,▼,INR,2026-05-16 13:15:20,✅ Success,,,,,,,,,,
+Index,Nifty Bank,^NSEBANK,53710.35,54128.95,-418.6,-0.77,▼,INR,2026-05-16 13:15:21,✅ Success,,,,,,,,,,
+Index,Nasdaq,^IXIC,26225.145,26635.223,-410.08,-1.54,▼,USD,2026-05-16 13:15:22,✅ Success,,,,,,,,,,
+Index,S&P 500,^GSPC,7408.5,7501.24,-92.74,-1.24,▼,USD,2026-05-16 13:15:23,✅ Success,,,,,,,,,,
+Index,Dow Jones,^DJI,49526.17,50063.46,-537.29,-1.07,▼,USD,2026-05-16 13:15:24,✅ Success,,,,,,,,,,
+Share,NVIDIA Corporation,NVDA,225.32,235.74,-10.42,-4.42,▼,USD,2026-05-16 13:15:47,✅ Success,236.54,129.16,5457368842240.0,46.077713,4.89,177323868.0,170635714.0,Technology,Semiconductors,NMS
+Share,KPIT Technologies Limited,KPITTECH.NS,703.7,709.0,-5.3,-0.75,▼,INR,2026-05-16 13:16:08,✅ Success,1434.5,624.9,191566299136.0,30.214684,23.29,1215690.0,2291622.0,Technology,Software - Infrastructure,NSI
+Gold (10g),GC=F,140735.64,144542.56,-3806.92,-2.63,INR,commodity
+Silver,SI=F,7441.02,8187.65,-746.53,-9.12,INR,commodity
+Copper,HG=F,604.04,634.41,-30.71,-4.84,INR,commodity
+Crude Oil,CL=F,9693.37,9299.96,393.42,4.23,INR,commodity
+Natural Gas,NG=F,284.03,277.69,6.72,2.42,INR,commodity
+Sensex,^BSESN,75237.99,75398.7,-160.71,-0.21,INR,index
+Nifty 50,^NSEI,23643.5,23689.6,-46.1,-0.19,INR,index
+Nifty Bank,^NSEBANK,53710.35,54128.95,-418.6,-0.77,INR,index
+Nasdaq,^IXIC,26225.145,26635.223,-410.08,-1.54,USD,index
+S&P 500,^GSPC,7408.5,7501.24,-92.74,-1.24,USD,index
+Dow Jones,^DJI,49526.17,50063.46,-537.29,-1.07,USD,index
